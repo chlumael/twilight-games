@@ -706,7 +706,9 @@
    },
    "banners": {
     "arknights:official:LINKAGE_KR_42_0_5": "arknights/b/885d5fa835d8.webp",
-    "arknights:official:DOUBLE_KR_42_0_6": "arknights/b/f7b14103ea8e.webp"
+    "arknights:official:DOUBLE_KR_42_0_6": "arknights/b/f7b14103ea8e.webp",
+    "arknights:official:LINKAGE_KR_42_0_7": "arknights/b/6ecc784a47a3.webp",
+    "arknights:official:DOUBLE_EN_42_0_9": "arknights/b/d82963baa9c8.webp"
    }
   },
   "endfield": {
