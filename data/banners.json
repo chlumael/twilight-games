@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-11-26T23:25:38.442Z",
+ "generatedAt": "2026-12-05T13:52:48.449Z",
  "games": {
   "genshin": [
    {
@@ -5594,6 +5594,7 @@
      }
     ],
     "nameEn": "Harmonious Abundance",
+    "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/21995c3a1bfd9b8db3fed2b9b95e9e66_2210200271569249249_transformed.png",
     "pool": [
      {
       "id": "ko:유메미즈키 미즈키",
@@ -5627,8 +5628,7 @@
       "id": "ko:진",
       "ko": "진"
      }
-    ],
-    "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/21995c3a1bfd9b8db3fed2b9b95e9e66_2210200271569249249_transformed.png"
+    ]
    },
    {
     "id": "genshin:genshin-char:2026-11-24 18:00:00:2",
@@ -5663,6 +5663,7 @@
      }
     ],
     "nameEn": "Ya-hoho! Compendium",
+    "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/d9f2def9fda6beb8c0a0d8eecaa7c303_6974861869674236406_transformed.png",
     "pool": [
      {
       "id": "ko:유메미즈키 미즈키",
@@ -5696,8 +5697,7 @@
       "id": "ko:진",
       "ko": "진"
      }
-    ],
-    "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/d9f2def9fda6beb8c0a0d8eecaa7c303_6974861869674236406_transformed.png"
+    ]
    },
    {
     "id": "genshin:genshin-weapon:2026-11-24 18:00:00:1",
@@ -5747,6 +5747,7 @@
      }
     ],
     "nameEn": "Epitome Invocation",
+    "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/c393696f9b9bd63bacf13f64196d0239_8032238527439595217_transformed.png",
     "pool": [
      {
       "id": "ko:천공의 검",
@@ -5788,8 +5789,7 @@
       "id": "ko:천공의 날개",
       "ko": "천공의 날개"
      }
-    ],
-    "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/c393696f9b9bd63bacf13f64196d0239_8032238527439595217_transformed.png"
+    ]
    },
    {
     "id": "genshin:genshin-chronicled:2026-11-24 18:00:00:1",
@@ -8323,6 +8323,48 @@
      }
     ],
     "image": "https://ark-kr-static-online-1300509597.yo-star.com/announce/images/20261119/b94162af51ba19588ea76fa5ffbf188d.jpg"
+   },
+   {
+    "id": "arknights:official:LINKAGE_KR_42_0_7",
+    "group": "arknights-collab",
+    "name": "콜라보 헤드헌팅",
+    "start": "2026-11-29T15:00:00.000Z",
+    "startApprox": true,
+    "end": null,
+    "version": null,
+    "source": "명일방주 게임 내 공식 공지",
+    "featured": [
+     {
+      "id": "ko:불꽃으로벼려진",
+      "ko": "불꽃으로벼려진"
+     }
+    ],
+    "featuredRare": [
+     {
+      "id": "ko:재개방",
+      "ko": "재개방"
+     }
+    ],
+    "needsReview": true,
+    "image": "https://ark-kr-static-online-1300509597.yo-star.com/announce/images/20261127/20e1e73600518da4978a24ac49a1782a.jpg"
+   },
+   {
+    "id": "arknights:official:DOUBLE_EN_42_0_9",
+    "group": "arknights-standard",
+    "name": "일반 헤드헌팅",
+    "start": "2026-12-03T19:00:00.000Z",
+    "end": "2026-12-17T18:59:00.000Z",
+    "version": null,
+    "source": "명일방주 게임 내 공식 공지",
+    "featured": [
+     {
+      "id": "ko:칸타빌레",
+      "ko": "칸타빌레"
+     }
+    ],
+    "featuredRare": [],
+    "needsReview": true,
+    "image": "https://ark-kr-static-online-1300509597.yo-star.com/announce/images/20261203/62c7ab7bacfea44217d2771353528cb8.jpg"
    }
   ]
  },
@@ -8399,47 +8441,23 @@
     "start": "2026-11-25T04:00:00.000Z",
     "end": "2026-12-06T19:59:00.000Z",
     "source": "원신 게임 안 공지"
+   },
+   {
+    "id": "genshin:ann:3364",
+    "kind": "event",
+    "title": "「지맥의 격류」",
+    "start": "2026-12-05T04:00:00.000Z",
+    "end": "2026-12-13T19:59:00.000Z",
+    "source": "원신 게임 안 공지"
    }
   ],
   "arknights": [
-   {
-    "id": "arknights:act:act4collection",
-    "kind": "event",
-    "title": "고성 귀환",
-    "start": "2025-10-14T02:00:00.000Z",
-    "end": "2025-10-27T18:59:59.000Z",
-    "source": "명일방주 한국 서버 게임 데이터"
-   },
-   {
-    "id": "arknights:act:act49sign",
-    "kind": "event",
-    "title": "축전 출석 이벤트",
-    "start": "2025-10-14T02:00:00.000Z",
-    "end": "2025-10-27T18:59:59.000Z",
-    "source": "명일방주 한국 서버 게임 데이터"
-   },
-   {
-    "id": "arknights:act:act11pray",
-    "kind": "event",
-    "title": "용문 복권방 로그인 이벤트",
-    "start": "2025-10-14T02:00:00.000Z",
-    "end": "2025-10-27T18:59:59.000Z",
-    "source": "명일방주 한국 서버 게임 데이터"
-   },
    {
     "id": "arknights:act:act42side",
     "kind": "event",
     "title": "중생의 여정",
     "start": "2025-10-14T02:00:00.000Z",
     "end": "2025-11-03T18:59:59.000Z",
-    "source": "명일방주 한국 서버 게임 데이터"
-   },
-   {
-    "id": "arknights:act:act1enemyduel",
-    "kind": "event",
-    "title": "듀얼 채널: 그린 그래스빌",
-    "start": "2025-10-14T02:00:00.000Z",
-    "end": "2025-10-29T18:59:59.000Z",
     "source": "명일방주 한국 서버 게임 데이터"
    },
    {
@@ -8952,6 +8970,14 @@
     "title": "진지 축구 챔피언십",
     "start": "2026-11-23T07:00:00.000Z",
     "end": "2026-12-06T18:59:59.000Z",
+    "source": "명일방주 한국 서버 게임 데이터"
+   },
+   {
+    "id": "arknights:act:act24sre",
+    "kind": "event",
+    "title": "불을 쫓는 낙엽 (재개방)",
+    "start": "2026-11-30T07:00:00.000Z",
+    "end": "2026-12-09T18:59:59.000Z",
     "source": "명일방주 한국 서버 게임 데이터"
    }
   ],
@@ -9543,6 +9569,24 @@
     "startApprox": true,
     "source": "림버스 스팀 공지",
     "url": "https://store.steampowered.com/news/app/1973530/view/706656188498970097"
+   },
+   {
+    "id": "limbus:news:667257305800116276",
+    "kind": "offline",
+    "title": "11월 30일(월) 라이브 방송 예정입니다.",
+    "start": "2026-11-30T02:36:00.000Z",
+    "end": "2026-11-30T03:34:00.000Z",
+    "source": "림버스 스팀 공지",
+    "url": "https://store.steampowered.com/news/app/1973530/view/667257305800116276"
+   },
+   {
+    "id": "limbus:news:667257305800117189",
+    "kind": "offline",
+    "title": "프로젝트문 10주년 콘서트 영상 관련 안내",
+    "start": "2026-12-01T05:43:00.000Z",
+    "end": "2026-12-01T06:35:00.000Z",
+    "source": "림버스 스팀 공지",
+    "url": "https://store.steampowered.com/news/app/1973530/view/667257305800117189"
    }
   ]
  },
