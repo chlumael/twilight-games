@@ -49,6 +49,7 @@
     "늑대의 무용담": "genshin/i/gest_of_the_mighty_wolf.webp",
     "니콜": "genshin/i/nicole.webp",
     "닐루": "genshin/i/nilou.webp",
+    "다니카": "genshin/i/danica.webp",
     "다이루크": "genshin/i/diluc.webp",
     "달리아": "genshin/i/dahlia.webp",
     "달을 꿰뚫는 화살": "genshin/i/moonpiercer.webp",
@@ -70,6 +71,7 @@
     "뜨거운 태양의 후손": "genshin/i/scion_of_the_blazing_sun.webp",
     "라우마": "genshin/i/lauma.webp",
     "라이덴 쇼군": "genshin/i/raiden_shogun.webp",
+    "라이언의 열정": "genshin/i/blazing_lionfang.webp",
     "라이오슬리": "genshin/i/wriothesley.webp",
     "레이저": "genshin/i/razor.webp",
     "레일라": "genshin/i/layla.webp",
@@ -119,6 +121,7 @@
     "별의 낫 프로토타입": "genshin/i/prototype_starglitter.webp",
     "별지기의 시선": "genshin/i/starcallers_watch.webp",
     "보댜니차": "genshin/i/vodyanitsa.webp",
+    "봄의 파도": "genshin/i/torrents_of_spring.webp",
     "부식의 검": "genshin/i/festering_desire.webp",
     "북두": "genshin/i/beidou.webp",
     "불꽃의 인도자": "genshin/i/emberwell.webp",
@@ -175,6 +178,7 @@
     "신학": "genshin/i/shenhe.webp",
     "실로닌": "genshin/i/xilonen.webp",
     "심금을 울리는 하얀 비": "genshin/i/silvershower_heartstrings.webp",
+    "아나스타샤": "genshin/i/anastasya.webp",
     "아라타키 이토": "genshin/i/arataki_itto.webp",
     "아를레키노": "genshin/i/arlecchino.webp",
     "아메노마 카게우치가타나": "genshin/i/amenoma_kageuchi.webp",
@@ -231,6 +235,7 @@
     "유야의 왈츠": "genshin/i/mitternachts_waltz.webp",
     "유월창": "genshin/i/crescent_pike.webp",
     "은강검": "genshin/i/silver_light.webp",
+    "은빛 백야": "genshin/i/silverdawn.webp",
     "음유시인의 악장": "genshin/i/the_widsith.webp",
     "응광": "genshin/i/ningguang.webp",
     "이네파": "genshin/i/ineffa.webp",
@@ -353,7 +358,10 @@
     "genshin:genshin-char:2026-11-24 18:00:00:1": "genshin/b/4a3400fcdc8d.webp",
     "genshin:genshin-char:2026-11-24 18:00:00:2": "genshin/b/3faf1d1b7fff.webp",
     "genshin:genshin-weapon:2026-11-24 18:00:00:1": "genshin/b/511f38ccc97f.webp",
-    "genshin:genshin-chronicled:2026-11-24 18:00:00:1": "genshin/b/73b3d093ed0b.webp"
+    "genshin:genshin-chronicled:2026-11-24 18:00:00:1": "genshin/b/73b3d093ed0b.webp",
+    "genshin:genshin-char:2026-12-16 06:00:00:1": "genshin/b/c328c9a65f3d.webp",
+    "genshin:genshin-char:2026-12-16 06:00:00:2": "genshin/b/3c72ecb8cec7.webp",
+    "genshin:genshin-weapon:2026-12-16 06:00:00:1": "genshin/b/1d3fb025afea.webp"
    }
   },
   "arknights": {
@@ -706,7 +714,8 @@
    },
    "banners": {
     "arknights:official:LINKAGE_KR_42_0_5": "arknights/b/885d5fa835d8.webp",
-    "arknights:official:DOUBLE_KR_42_0_6": "arknights/b/f7b14103ea8e.webp"
+    "arknights:official:DOUBLE_KR_42_0_6": "arknights/b/f7b14103ea8e.webp",
+    "arknights:official:DOUBLE_KR_43_0_4": "arknights/b/340b11c01054.webp"
    }
   },
   "endfield": {
@@ -734,10 +743,12 @@
     "기사도 정신": "endfield/i/wpn_funnel_0008.webp",
     "끝없는 방랑": "endfield/i/wpn_sword_0016.webp",
     "끝없는 여정": "endfield/i/wpn_pistol_0003.webp",
+    "남치": "endfield/o/namtch.webp",
     "늑대의 혈흔": "endfield/i/wpn_sword_0022.webp",
     "달콤한 거래": "endfield/i/wpn_lance_0017.webp",
     "드러난 칼날": "endfield/i/wpn_sword_0008.webp",
     "등불의 사명": "endfield/i/wpn_lance_0007.webp",
+    "떠오르는 별": "endfield/i/wpn_pistol_0013.webp",
     "라스트 라이트": "endfield/o/lastrite.webp",
     "레바테인": "endfield/o/laevatain.webp",
     "로시": "endfield/o/rossi.webp",
@@ -782,6 +793,7 @@
     "예술의 폭군": "endfield/i/wpn_pistol_0010.webp",
     "오토 하이퍼노바": "endfield/i/wpn_funnel_0001.webp",
     "옥에 깃든 형체": "endfield/i/wpn_claym_0018.webp",
+    "와파린": "endfield/o/warfarin.webp",
     "용사": "endfield/i/wpn_lance_0010.webp",
     "용조의 불꽃": "endfield/i/wpn_sword_0006.webp",
     "울프가드": "endfield/o/wulfgard.webp",
@@ -795,7 +807,6 @@
     "작품: 중생": "endfield/i/wpn_pistol_0006.webp",
     "작품: 침식 흔적": "endfield/i/wpn_funnel_0006.webp",
     "장대한 염원": "endfield/i/wpn_sword_0021.webp",
-    "장방이": "endfield/o/zhuangfy.webp",
     "적영": "endfield/i/wpn_claym_0017.webp",
     "전성기": "endfield/i/wpn_lance_0016.webp",
     "조망": "endfield/i/wpn_sword_0026.webp",
@@ -816,7 +827,6 @@
     "테르밋 커터": "endfield/i/wpn_sword_0012.webp",
     "티프로스": "endfield/o/typhoea.webp",
     "판": "endfield/o/dapan.webp",
-    "펠리카": "endfield/o/perlica.webp",
     "포그라니치니크": "endfield/o/pogranichnik.webp",
     "폭발 유닛": "endfield/i/wpn_funnel_0010.webp",
     "푸치나": "endfield/o/purrche.webp",
@@ -847,6 +857,7 @@
     "endfield:official:7012": "endfield/b/1389138a7820.webp",
     "endfield:official:5204": "endfield/b/86f321a7b718.webp",
     "endfield:official:8992": "endfield/b/6650c32a491f.webp",
+    "endfield:official:0733": "endfield/b/16a23f8266a2.webp",
     "endfield:arsenal:용조 신청": "endfield/b/cf245076a21a.webp",
     "endfield:arsenal:순행 신청": "endfield/b/3ff81dc93600.webp",
     "endfield:arsenal:화도 신청": "endfield/b/06abff10e600.webp",
@@ -1070,6 +1081,7 @@
     "영작오 [宁作吾] 홍루": "limbus/e/20609.webp",
     "오감도 이상": "limbus/e/20101.webp",
     "오트쿠튀르::르누아르 3F 방송실 홍루": "limbus/i/10617.webp",
+    "오트쿠튀르::르누아르 B2F 염색실 이스마엘": "limbus/i/10817.webp",
     "오트쿠튀르::르누아르 B3F 건조장 이상": "limbus/i/10117.webp",
     "오트쿠튀르::르누아르 브랜드 매니저 돈키호테": "limbus/i/10315.webp",
     "오트쿠튀르::르루주 B2F 타래둥지 그레고르": "limbus/i/11217.webp",
@@ -1127,6 +1139,7 @@
     "크리스마스 악몽 이스마엘": "limbus/e/20808.webp",
     "타인의 사슬 뫼르소": "limbus/e/20501.webp",
     "토 파토스 마토스 오티스": "limbus/e/21101.webp",
+    "특별 편성 : 크리스마스의 노동 돈키호테": "limbus/e/20311.webp",
     "파도의 만가 이스마엘": "limbus/e/20810.webp",
     "평생 스튜 돈키호테": "limbus/e/20304.webp",
     "평생 스튜 싱클레어": "limbus/e/21003.webp",
@@ -1200,7 +1213,8 @@
     "limbus:official:2026-10-15": "limbus/b/143aafdb97b8.webp",
     "limbus:official:2026-10-29": "limbus/b/ce0c19be63f6.webp",
     "limbus:official:walpurgis-10": "limbus/b/7b2f08d251b1.webp",
-    "limbus:official:2026-11-26": "limbus/b/6649de080af5.webp"
+    "limbus:official:2026-11-26": "limbus/b/6649de080af5.webp",
+    "limbus:official:2026-12-24": "limbus/b/076bc69c8ec8.webp"
    }
   }
  }
